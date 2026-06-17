@@ -53,8 +53,11 @@ final model, achieving 78.65% accuracy on unseen test data.
 
 ## Project Structure
 Titanic_Project/
+
 ├── Data/
+
 │   └── Titanic-Dataset.csv
+
 └── Titanic_Survival_Prediction.ipynb
 
 ## How To Run
